@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inkblade Journey Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="game-shell" aria-label="Inkblade Journey playable prototype">
+      <canvas id="game"></canvas>
+
+      <section class="hud hud-player" aria-label="player status">
+        <div class="portrait">
+          <span class="level">14</span>
+        </div>
+        <div class="identity">
+          <div class="hero-name">凌云</div>
+          <div class="bar hp"><span id="hp-fill"></span><strong id="hp-text">1000 / 1000</strong></div>
+          <div class="bar qi"><span id="qi-fill"></span><strong id="qi-text">150 / 150</strong></div>
+          <div class="charges" id="charges"></div>
+        </div>
+      </section>
+
+      <section class="hud poem" aria-label="stage title">
+        <span>山河如墨</span>
+        <span>剑意凌云</span>
+      </section>
+
+      <section class="hud hud-map" aria-label="map">
+        <div class="soul"><span></span><strong id="soul-text">1286</strong></div>
+        <div class="mini-map">
+          <i class="room r1"></i>
+          <i class="room r2"></i>
+          <i class="room r3"></i>
+          <i class="room r4"></i>
+          <i id="map-dot"></i>
+        </div>
+        <div class="area">青云崖 <strong id="progress-text">36%</strong></div>
+      </section>
+
+      <section class="hud combo" id="combo-box" aria-live="polite">
+        <strong id="combo-count">0</strong><span>连击</span>
+        <em id="combo-bonus">伤害 +0%</em>
+      </section>
+
+      <section class="hud skills" aria-label="skills">
+        <button class="slot flask" data-action="potion"><span>Q</span></button>
+        <button class="slot blade" data-action="attack"><span>J</span></button>
+        <button class="slot wave" data-action="crescent"><span>K</span></button>
+        <button class="slot step" data-action="shadow"><span>L</span></button>
+        <button class="slot seal" data-action="ultimate"><span>R</span></button>
+      </section>
+
+      <div class="vignette"></div>
+      <script src="./game.js"></script>
+    </main>
+  </body>
+</html>
